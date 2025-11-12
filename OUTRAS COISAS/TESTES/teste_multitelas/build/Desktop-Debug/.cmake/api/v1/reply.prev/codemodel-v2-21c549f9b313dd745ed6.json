@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-1464708b7607cd74182d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "teste_multitelas",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "teste_multitelas::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-teste_multitelas-Debug-5b9e79a5818993bc52f0.json",
+					"name" : "teste_multitelas",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "teste_multitelas_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-teste_multitelas_autogen-Debug-f9a08f5a959bbc1c79c4.json",
+					"name" : "teste_multitelas_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "teste_multitelas_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-teste_multitelas_autogen_timestamp_deps-Debug-b4db1905661ba394589e.json",
+					"name" : "teste_multitelas_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/gg128/teste_multitelas/build/Desktop-Debug",
+		"source" : "/home/gg128/teste_multitelas"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

@@ -1,0 +1,1 @@
+Essa classe representa os vendedores que podem logar e realizar as operações no sistema. É apenas dados que podem ser armazenados em arquivos externos e estarem na memória durante a exec do programa.

@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Login</class>
+ <widget class="QMainWindow" name="Login">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1067</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1067</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1067</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Login - Sistema de Vendas Integrado - DRIVE TECH</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="recourses.qrc">
+    <normaloff>:/imgs/Imagens/Logo sem nome.png</normaloff>:/imgs/Imagens/Logo sem nome.png</iconset>
+  </property>
+  <property name="autoFillBackground">
+   <bool>false</bool>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow {
+    background-image: url(:/imgs/Imagens/fundo gerenciador.png); 
+	background-repeat: no-repeat;
+	margin: 0px;
+    padding: 0px;
+    border: none;
+}
+
+#titulo{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 56px;
+	font-weight: 700;
+}
+
+#cartaoAcesso{
+	background-color: #2F3436; 
+    border-radius: 10px;       
+    padding: 30px;           
+}
+
+#tituloCartao{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 36px;
+	font-weight: 700;
+}
+
+#creditos{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 18px;
+	font-weight: 700;
+}
+
+QLineEdit {
+    background-color: #3E434B;
+    border: 2px solid #75b545; 
+    border-radius: 5px;             
+    color: #F5F5F7;          
+    font-family: &quot;Arial&quot;;
+    	font-size: 28px;
+	font-weight: 550;
+}
+
+QLineEdit:focus {
+    border: 2px solid #66256c; 
+}
+
+#botaoLogar {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #66256c
+                                stop:1 #75b545);
+    color: #ffffff;  
+    font-family: &quot;Arial&quot;;
+    font-size: 20px;
+    font-weight: 700;
+    border: none; 
+    border-radius: 7px;  
+}
+
+#botaoLogar:hover {
+background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #9a3fa6, stop:1 #9eea5a);
+}
+
+#botaoLimpar{
+    background: #BF2A0D;
+    color: #ffffff;  
+    font-family: &quot;Arial&quot;;
+    font-size: 16px;
+    font-weight: 700;
+    border: none; 
+    border-radius: 7px;  
+}
+
+#botaoLimpar:hover {
+background: #ff3612;
+}
+
+#mostrarSenha {
+    color: #ffffff;            
+    font-family: &quot;Arial&quot;; 
+    font-size: 18px; 
+    spacing: 6px;
+}
+
+#mostrarSenha::indicator {
+    width: 16px;               
+    height: 16px;          
+    border: 1px solid #5A5F6B; 
+    background-color: #3E434B;
+    border-radius: 3px;
+}
+
+#mostrarSenha::indicator:hover {
+    border: 1px solid #8B4DCC; 
+}
+
+#mostrarSenha::indicator:checked {
+    background-color: #9C27B0;
+    border: 1px solid #9C27B0;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <widget class="QLabel" name="logo">
+    <property name="geometry">
+     <rect>
+      <x>33</x>
+      <y>185</y>
+      <width>444</width>
+      <height>228</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="recourses.qrc">:/imgs/Imagens/Logo projeto.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="titulo">
+    <property name="geometry">
+     <rect>
+      <x>48</x>
+      <y>7</y>
+      <width>970</width>
+      <height>111</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;SISTEMA DE VENDAS INTEGRADO:&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QGroupBox" name="cartaoAcesso">
+    <property name="geometry">
+     <rect>
+      <x>530</x>
+      <y>115</y>
+      <width>460</width>
+      <height>427</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string/>
+    </property>
+    <widget class="QLabel" name="tituloCartao">
+     <property name="geometry">
+      <rect>
+       <x>50</x>
+       <y>25</y>
+       <width>360</width>
+       <height>61</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>ACESSAR SISTEMA:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="entradaLogin">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>117</y>
+       <width>400</width>
+       <height>61</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>👤 Login</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="botaoLogar">
+     <property name="geometry">
+      <rect>
+       <x>255</x>
+       <y>345</y>
+       <width>150</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>LOGAR</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="entradaSenha">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>212</y>
+       <width>400</width>
+       <height>61</height>
+      </rect>
+     </property>
+     <property name="contextMenuPolicy">
+      <enum>Qt::CustomContextMenu</enum>
+     </property>
+     <property name="acceptDrops">
+      <bool>true</bool>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="echoMode">
+      <enum>QLineEdit::Password</enum>
+     </property>
+     <property name="placeholderText">
+      <string>🔑 Senha</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="botaoLimpar">
+     <property name="geometry">
+      <rect>
+       <x>55</x>
+       <y>345</y>
+       <width>150</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>LIMPAR CAMPOS</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="mostrarSenha">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>284</y>
+       <width>141</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Mostrar senha</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="creditos">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>550</y>
+      <width>691</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Developed by: Gabriel F. &amp; Thiago A. | Powered by: QtCreator</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1067</width>
+     <height>20</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources>
+  <include location="recourses.qrc"/>
+ </resources>
+ <connections/>
+</ui>

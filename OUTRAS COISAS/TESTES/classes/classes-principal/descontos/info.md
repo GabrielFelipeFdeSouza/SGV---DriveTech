@@ -1,0 +1,1 @@
+São as classes que são implementadas usando o padrão de projeto Strategy para fornecer desconto as vendas realizadas.

@@ -1,0 +1,1 @@
+É a classe que representa o cliente que pode fazer compras. É apenas dados que podem ser armazenados em arquivos externos e estarem na memória durante a exec do programa.

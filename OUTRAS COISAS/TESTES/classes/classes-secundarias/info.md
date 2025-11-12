@@ -1,0 +1,1 @@
+São classes menos importantes, que em geral são apenas os dados e usadas pelas classes principais.

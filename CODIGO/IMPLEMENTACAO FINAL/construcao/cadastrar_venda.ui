@@ -1,0 +1,577 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>cadastrar_venda</class>
+ <widget class="QWidget" name="cadastrar_venda">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1600</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1600</width>
+    <height>900</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1600</width>
+    <height>900</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Cadastrar Venda - DRIVE TECH</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="recourses.qrc">
+    <normaloff>:/imgs/Imagens/Logo sem nome.png</normaloff>:/imgs/Imagens/Logo sem nome.png</iconset>
+  </property>
+  <property name="layoutDirection">
+   <enum>Qt::LeftToRight</enum>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">cadastrar_venda{
+    background-color: #282828;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+#titulo{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 50px;
+	font-weight: 700;
+}
+
+QGroupBox{
+	background-color: #2F3436;
+	border: 3px solid #050505 ; 
+}
+
+#subtitulo1, #subtitulo2, #subtitulo3, #subtitulo4{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 34px;
+	font-weight: 700;
+}
+
+#campo_txt_1, #campo_txt_2, #campo_txt_3, #campo_txt_4, #campo_txt_5, #campo_txt_6, #campo_txt_7, #campo_txt_8, #campo_txt_9, #campo_txt_10 , #campo_txt_11{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 30px;
+	font-weight: 700;
+}
+
+#resposta_cliente, #resposta_veiculo, #resposta_desconto{
+	font-family: &quot;Arial&quot;;
+	font-size: 26px;
+	font-weight: 700;
+}
+
+#resposta_fixa{
+	font-family: &quot;Arial&quot;;
+	font-size: 26px;
+	font-weight: 700;
+	color: green;
+}
+
+#cadastrar{
+    background: #66256c;
+    color: #ffffff;  
+    font-family: &quot;Arial&quot;;
+    font-size: 30px;
+    font-weight: 700;
+    border: none;  
+	border-radius: 7px; 
+}
+
+#cadastrar:hover {
+background: #9F37A6;
+}</string>
+  </property>
+  <widget class="QLabel" name="titulo">
+   <property name="geometry">
+    <rect>
+     <x>450</x>
+     <y>25</y>
+     <width>700</width>
+     <height>52</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>CADASTRAR NOVA VENDA:</string>
+   </property>
+  </widget>
+  <widget class="QGroupBox" name="groupBox">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>115</y>
+     <width>1500</width>
+     <height>750</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string/>
+   </property>
+   <widget class="QLineEdit" name="entradaCpf_Cnpj">
+    <property name="geometry">
+     <rect>
+      <x>197</x>
+      <y>230</y>
+      <width>330</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="inputMask">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="campo_txt_2">
+    <property name="geometry">
+     <rect>
+      <x>37</x>
+      <y>230</y>
+      <width>121</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>CPF:</string>
+    </property>
+   </widget>
+   <widget class="Line" name="line">
+    <property name="geometry">
+     <rect>
+      <x>600</x>
+      <y>0</y>
+      <width>15</width>
+      <height>350</height>
+     </rect>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Vertical</enum>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioCnpj">
+    <property name="geometry">
+     <rect>
+      <x>197</x>
+      <y>165</y>
+      <width>281</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Cliente Jurídico</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="radioCpf">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>197</x>
+      <y>120</y>
+      <width>261</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Cliente Físico</string>
+    </property>
+    <property name="checked">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="subtitulo1">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>25</y>
+      <width>600</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>1. DADOS CLIENTE:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="campo_txt_1">
+    <property name="geometry">
+     <rect>
+      <x>67</x>
+      <y>130</y>
+      <width>121</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>TIPO:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="resposta_cliente">
+    <property name="geometry">
+     <rect>
+      <x>67</x>
+      <y>300</y>
+      <width>450</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>TextLabel</string>
+    </property>
+   </widget>
+   <widget class="Line" name="line_2">
+    <property name="geometry">
+     <rect>
+      <x>700</x>
+      <y>350</y>
+      <width>15</width>
+      <height>400</height>
+     </rect>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Vertical</enum>
+    </property>
+   </widget>
+   <widget class="QLabel" name="subtitulo2">
+    <property name="geometry">
+     <rect>
+      <x>607</x>
+      <y>25</y>
+      <width>900</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>2. DADOS VEICULO:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="campo_txt_3">
+    <property name="geometry">
+     <rect>
+      <x>880</x>
+      <y>120</y>
+      <width>121</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>TIPO:</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="entradaTipo">
+    <property name="geometry">
+     <rect>
+      <x>1004</x>
+      <y>120</y>
+      <width>221</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>Carro</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Moto</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QLabel" name="campo_txt_4">
+    <property name="geometry">
+     <rect>
+      <x>700</x>
+      <y>210</y>
+      <width>111</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Modelo:</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="entradaModelo">
+    <property name="geometry">
+     <rect>
+      <x>830</x>
+      <y>210</y>
+      <width>591</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="Line" name="line_3">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>348</y>
+      <width>1500</width>
+      <height>3</height>
+     </rect>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Horizontal</enum>
+    </property>
+   </widget>
+   <widget class="QLabel" name="subtitulo3">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>380</y>
+      <width>650</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>3. PAGAMENTO:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="campo_txt_5">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>490</y>
+      <width>121</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>FORMA:</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="entradaPagamento">
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>490</y>
+      <width>271</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>A vista</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Parcelado</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QComboBox" name="entradaDesconto">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>580</y>
+      <width>361</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>Sem desconto</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Cliente Fidelidade</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Promoção Especial</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Vendas Corporativas</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QLabel" name="campo_txt_6">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>580</y>
+      <width>181</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>DESCONTO:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="resposta_fixa">
+    <property name="geometry">
+     <rect>
+      <x>700</x>
+      <y>300</y>
+      <width>450</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Veículo Disponível no estoque!</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="resposta_desconto">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>660</y>
+      <width>671</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>TextLabel</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="subtitulo4">
+    <property name="geometry">
+     <rect>
+      <x>660</x>
+      <y>380</y>
+      <width>831</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>4. DADOS FINAIS E APROVAÇÃO:</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="cadastrar">
+    <property name="geometry">
+     <rect>
+      <x>905</x>
+      <y>630</y>
+      <width>315</width>
+      <height>81</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>CADASTRAR VENDA</string>
+    </property>
+   </widget>
+   <widget class="QDateEdit" name="entradaData">
+    <property name="geometry">
+     <rect>
+      <x>1030</x>
+      <y>540</y>
+      <width>245</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="dateTime">
+     <datetime>
+      <hour>0</hour>
+      <minute>0</minute>
+      <second>0</second>
+      <year>2025</year>
+      <month>11</month>
+      <day>12</day>
+     </datetime>
+    </property>
+    <property name="maximumDate">
+     <date>
+      <year>2027</year>
+      <month>7</month>
+      <day>4</day>
+     </date>
+    </property>
+    <property name="minimumDate">
+     <date>
+      <year>2022</year>
+      <month>7</month>
+      <day>4</day>
+     </date>
+    </property>
+    <property name="calendarPopup">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="campo_txt_10">
+    <property name="geometry">
+     <rect>
+      <x>820</x>
+      <y>550</y>
+      <width>201</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Data Compra:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="campo_txt_11">
+    <property name="geometry">
+     <rect>
+      <x>840</x>
+      <y>470</y>
+      <width>121</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Filial:</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="entradaFilial">
+    <property name="geometry">
+     <rect>
+      <x>960</x>
+      <y>460</y>
+      <width>311</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>Londrina</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Maringa</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Curitiba</string>
+     </property>
+    </item>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="voltar">
+   <property name="geometry">
+    <rect>
+     <x>1445</x>
+     <y>0</y>
+     <width>155</width>
+     <height>77</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>🚪 VOLTAR</string>
+   </property>
+  </widget>
+ </widget>
+ <resources>
+  <include location="recourses.qrc"/>
+ </resources>
+ <connections/>
+</ui>

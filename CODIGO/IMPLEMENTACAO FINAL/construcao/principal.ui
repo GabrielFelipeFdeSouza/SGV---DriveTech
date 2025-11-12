@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>principal</class>
+ <widget class="QWidget" name="principal">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1600</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1600</width>
+    <height>900</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1600</width>
+    <height>900</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Sistema de Vendas Integrado - DRIVE TECH</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="recourses.qrc">
+    <normaloff>:/imgs/Imagens/Logo sem nome.png</normaloff>:/imgs/Imagens/Logo sem nome.png</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#principal{
+	background-color: #282828;
+	margin: 0px;
+    padding: 0px;
+    border: none;
+}
+
+#groupBox{
+	background-color: #2F3436;
+	border: 3px solid #050505 ; 
+}
+
+#nome{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 26px;
+	font-weight: 700;
+}
+
+#detalhes{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 24px;
+	font-weight: 700;
+}
+
+QPushButton{
+    background: #66256c;
+    color: #ffffff;  
+    font-family: &quot;Arial&quot;;
+    font-size: 34px;
+    font-weight: 700;
+    border: none; 
+    border-radius: 7px;  
+}
+
+QPushButton:hover {
+background: #9F37A6;
+}
+
+#acoes{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 36px;
+	font-weight: 700;
+}
+
+#sair{
+	background: #BF2A0D;
+	font-size: 36px;
+}
+
+#sair:hover {
+background: #ff3612;
+}
+</string>
+  </property>
+  <widget class="QGroupBox" name="groupBox">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>1</y>
+     <width>450</width>
+     <height>899</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string/>
+   </property>
+   <widget class="QLabel" name="imgVendedor">
+    <property name="geometry">
+     <rect>
+      <x>123</x>
+      <y>15</y>
+      <width>204</width>
+      <height>204</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="recourses.qrc">:/imgs/Imagens/login.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="nome">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>217</y>
+      <width>250</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>nome</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="irClientes">
+    <property name="geometry">
+     <rect>
+      <x>45</x>
+      <y>390</y>
+      <width>360</width>
+      <height>65</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>👤 Gerenciar Clientes</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="irEstoque">
+    <property name="geometry">
+     <rect>
+      <x>45</x>
+      <y>490</y>
+      <width>360</width>
+      <height>65</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>📦 Listar Estoque</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="acoes">
+    <property name="geometry">
+     <rect>
+      <x>125</x>
+      <y>320</y>
+      <width>200</width>
+      <height>40</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;AÇÕES:&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="irVendas">
+    <property name="geometry">
+     <rect>
+      <x>45</x>
+      <y>590</y>
+      <width>360</width>
+      <height>65</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>💲Nova Venda</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="irListarVendas">
+    <property name="geometry">
+     <rect>
+      <x>45</x>
+      <y>690</y>
+      <width>360</width>
+      <height>65</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>🗒️ Listar Vendas</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="sair">
+    <property name="geometry">
+     <rect>
+      <x>75</x>
+      <y>795</y>
+      <width>300</width>
+      <height>70</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>🚪Sair</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="logo">
+   <property name="geometry">
+    <rect>
+     <x>725</x>
+     <y>285</y>
+     <width>600</width>
+     <height>315</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="pixmap">
+    <pixmap resource="recourses.qrc">:/imgs/Imagens/Logo projeto.png</pixmap>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="detalhes">
+   <property name="geometry">
+    <rect>
+     <x>615</x>
+     <y>700</y>
+     <width>820</width>
+     <height>200</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>O sistema de vendas integrado da DRIVE TECH é o trabalho final
+da disciplina de POCO4A da UTFPR orientado pela professora Tamara.
+Ele contém os principios básicos da POO e nesse caso possui 5
+operações listadas no menu lateral da esquerda. 
+Mais detalhes de funcionamento e construção acesse o arquivo
+&quot;README.md&quot; que está na pasta de código desse projeto!</string>
+   </property>
+  </widget>
+ </widget>
+ <resources>
+  <include location="recourses.qrc"/>
+ </resources>
+ <connections/>
+</ui>

@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>listar_estoque</class>
+ <widget class="QWidget" name="listar_estoque">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1600</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1600</width>
+    <height>900</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1600</width>
+    <height>900</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Listar Estoque - DRIVE TECH</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="recourses.qrc">
+    <normaloff>:/imgs/Imagens/Logo sem nome.png</normaloff>:/imgs/Imagens/Logo sem nome.png</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">listar_estoque{
+    background-color: #282828;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+#titulo{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 50px;
+	font-weight: 700;
+}
+
+QGroupBox{
+	background-color: #2F3436;
+	border: 3px solid #050505 ; 
+}
+
+#quantidadeRegistros{
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 22px;
+	font-weight: 700;
+}
+
+ #campo, #campo2, #campo3{
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 26px;
+	font-weight: 700;
+}
+
+#listar{
+    background: #66256c;
+    color: #ffffff;  
+    font-family: &quot;Arial&quot;;
+    font-size: 32px;
+    font-weight: 700;
+    border: none;  
+	border-radius: 7px; 
+}
+
+#listar:hover {
+background: #9F37A6;
+}
+</string>
+  </property>
+  <widget class="QLabel" name="titulo">
+   <property name="geometry">
+    <rect>
+     <x>475</x>
+     <y>25</y>
+     <width>650</width>
+     <height>52</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>LISTAGEM DO ESTOQUE:</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="voltar">
+   <property name="geometry">
+    <rect>
+     <x>1445</x>
+     <y>0</y>
+     <width>155</width>
+     <height>77</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>🚪 VOLTAR</string>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="tabela">
+   <property name="geometry">
+    <rect>
+     <x>100</x>
+     <y>240</y>
+     <width>1400</width>
+     <height>610</height>
+    </rect>
+   </property>
+   <column>
+    <property name="text">
+     <string>Tipo Veiculo</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Filial</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Modelo</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Ano</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Valor (R$)</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Cor</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Disponibilidade</string>
+    </property>
+   </column>
+  </widget>
+  <widget class="QGroupBox" name="groupBox">
+   <property name="geometry">
+    <rect>
+     <x>100</x>
+     <y>105</y>
+     <width>1400</width>
+     <height>100</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string/>
+   </property>
+   <widget class="QLineEdit" name="entradaModelo">
+    <property name="geometry">
+     <rect>
+      <x>800</x>
+      <y>25</y>
+      <width>385</width>
+      <height>50</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="entradaTipo">
+    <property name="geometry">
+     <rect>
+      <x>440</x>
+      <y>25</y>
+      <width>221</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>Todos</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Carro</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Moto</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QPushButton" name="listar">
+    <property name="geometry">
+     <rect>
+      <x>1220</x>
+      <y>25</y>
+      <width>140</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Listar</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="campo2">
+    <property name="geometry">
+     <rect>
+      <x>690</x>
+      <y>25</y>
+      <width>95</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Modelo:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="campo">
+    <property name="geometry">
+     <rect>
+      <x>360</x>
+      <y>25</y>
+      <width>95</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Tipo:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="campo3">
+    <property name="geometry">
+     <rect>
+      <x>25</x>
+      <y>25</y>
+      <width>95</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Filial:</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="entradaFilial">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>25</y>
+      <width>228</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <item>
+     <property name="text">
+      <string>Todas</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Londrina</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Maringa</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Curitiba</string>
+     </property>
+    </item>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="quantidadeRegistros">
+   <property name="geometry">
+    <rect>
+     <x>100</x>
+     <y>860</y>
+     <width>450</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>TextLabel</string>
+   </property>
+  </widget>
+ </widget>
+ <resources>
+  <include location="recourses.qrc"/>
+ </resources>
+ <connections/>
+</ui>

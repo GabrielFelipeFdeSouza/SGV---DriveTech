@@ -1,0 +1,1 @@
+São as classes que representam o Vendedor e o Cliente no sistema, ambas são apenas dados que podem ser armazenados em arquivos externos e estarem na memória durante a exec do programa.

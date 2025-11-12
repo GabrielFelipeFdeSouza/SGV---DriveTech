@@ -1,0 +1,20 @@
+{
+	"BUILD_DIR" : "/home/gg128/teste_multitelas/build/Desktop-Debug/teste_multitelas_autogen",
+	"CMAKE_BINARY_DIR" : "/home/gg128/teste_multitelas/build/Desktop-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/gg128/teste_multitelas/build/Desktop-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/gg128/teste_multitelas",
+	"CMAKE_SOURCE_DIR" : "/home/gg128/teste_multitelas",
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "/home/gg128/teste_multitelas/build/Desktop-Debug/teste_multitelas_autogen/include",
+	"INPUTS" : [ "/home/gg128/teste_multitelas/midia/Logo projeto.png" ],
+	"LOCK_FILE" : "/home/gg128/teste_multitelas/build/Desktop-Debug/CMakeFiles/teste_multitelas_autogen.dir/AutoRcc_recouses_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "recouses" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_recouses.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt5/bin/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/home/gg128/teste_multitelas/build/Desktop-Debug/CMakeFiles/teste_multitelas_autogen.dir/AutoRcc_recouses_EWIEGA46WW_Used.txt",
+	"SOURCE" : "/home/gg128/teste_multitelas/recouses.qrc",
+	"VERBOSITY" : 0
+}

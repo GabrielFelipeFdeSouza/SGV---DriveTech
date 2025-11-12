@@ -1,0 +1,1 @@
+É o coração do backend, ela centraliza os dados e seus acessos. Usa o padrão Singleton para garantir apenas uma instancia dela e também observer para notificar as telas depeendentes quando houver atualização de dados primordiais.

@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>midia/Logo projeto.png</file>
+    </qresource>
+</RCC>

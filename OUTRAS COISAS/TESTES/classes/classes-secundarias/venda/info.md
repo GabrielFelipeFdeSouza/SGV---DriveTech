@@ -1,0 +1,1 @@
+É uma classe que representa uma venda realizada. É apenas dados que podem ser armazenados em arquivos externos e estarem na memória durante a exec do programa.

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>listar_vendas</class>
+ <widget class="QWidget" name="listar_vendas">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1600</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1600</width>
+    <height>900</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1600</width>
+    <height>900</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Listagem de Vendas - DRIVE TECH</string>
+  </property>
+  <property name="windowIcon">
+   <iconset resource="recourses.qrc">
+    <normaloff>:/imgs/Imagens/Logo sem nome.png</normaloff>:/imgs/Imagens/Logo sem nome.png</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">listar_vendas{
+    background-color: #282828;
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+#titulo{
+	qproperty-alignment: AlignCenter;
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 50px;
+	font-weight: 700;
+}
+
+QGroupBox{
+	background-color: #2F3436;
+	border: 3px solid #050505 ; 
+}
+
+#quantidadeRegistros{
+	color: #ffffff;
+	font-family: &quot;Arial&quot;;
+	font-size: 22px;
+	font-weight: 700;
+}
+</string>
+  </property>
+  <widget class="QPushButton" name="voltar">
+   <property name="geometry">
+    <rect>
+     <x>1445</x>
+     <y>0</y>
+     <width>155</width>
+     <height>77</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>🚪 VOLTAR</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="quantidadeRegistros">
+   <property name="geometry">
+    <rect>
+     <x>100</x>
+     <y>840</y>
+     <width>450</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>TextLabel</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="titulo">
+   <property name="geometry">
+    <rect>
+     <x>475</x>
+     <y>25</y>
+     <width>650</width>
+     <height>52</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>HISTÓRICO DE VENDAS:</string>
+   </property>
+  </widget>
+  <widget class="QTableWidget" name="tabela">
+   <property name="geometry">
+    <rect>
+     <x>100</x>
+     <y>130</y>
+     <width>1400</width>
+     <height>700</height>
+    </rect>
+   </property>
+   <column>
+    <property name="text">
+     <string>Data</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Nome Cliente</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>CPF / CNPJ</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Tipo Veiculo</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Modelo Veiculo</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Nome Vendedor</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Valor Original</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Valor Desconto</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Valor Final</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Filial</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Status</string>
+    </property>
+   </column>
+  </widget>
+ </widget>
+ <resources>
+  <include location="recourses.qrc"/>
+ </resources>
+ <connections/>
+</ui>

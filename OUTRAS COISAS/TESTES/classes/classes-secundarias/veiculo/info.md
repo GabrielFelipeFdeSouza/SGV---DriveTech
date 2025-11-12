@@ -1,0 +1,1 @@
+São classes que representam os veiculos vendidos, carros e motos. Usadas pelo gerenciador. Ambas são apenas dados que podem ser armazenados em arquivos externos e estarem na memória durante a exec do programa.

@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/imgs">
+        <file>Imagens/Logo projeto.png</file>
+        <file>Imagens/Logo sem nome.png</file>
+        <file>Imagens/fundo gerenciador.png</file>
+        <file>Imagens/login.png</file>
+    </qresource>
+    <qresource prefix="/styles">
+        <file>styles-base.qss</file>
+    </qresource>
+</RCC>

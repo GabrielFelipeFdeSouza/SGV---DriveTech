@@ -1,0 +1,11 @@
+No arquivo de estoque:
+
+Cada par de linhas representa registros idênticos, ou seja:
+
+(30, 260) → Chevrolet Onix
+
+(35, 99) → Toyota Etios
+
+(66, 147) → Honda XRE 300
+
+CONSERTAR POR CODIGO!!!

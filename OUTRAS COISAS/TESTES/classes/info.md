@@ -1,0 +1,3 @@
+Essa pasta contem a implementação básica das classes, poderemos migrar elas depois para o qt, mas aqui o corpo principal é só do back-end no momento, sem integrações com o front. Uma das coisas que precisamos depois que linkar tudo é unir o observer do gerenciador e alguns outros detalhes que só podem ser feitos no qt.
+
+Alguns erros nas declarações de strings são normal aqui, pois usaremos o tipo Qstring no qt.

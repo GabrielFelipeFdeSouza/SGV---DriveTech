@@ -1,0 +1,572 @@
+/*
+//====================================================================================================
+//                             ARQUIVO QSS PARA ESTILOS PADRÕES DO PROJETO:
+//====================================================================================================
+*/
+
+
+/* ==========================================
+ * ESTILO Botões de voltar
+ * ==========================================
+ */
+
+
+#voltar{
+	border-radius: 0px;
+	background: #BF2A0D;
+	font-family: "Arial", sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+	color: #ffffff;
+}
+
+#voltar:hover {
+background: #ff3612;
+}
+
+
+/* ==========================================
+ * ESTILO PADRÃO QMessageBox
+ * ==========================================
+ */
+
+
+QMessageBox {
+    background-color: #2F3436;
+    border: 3px solid #050505;
+    border-radius: 8px;
+}
+
+QMessageBox QLabel {
+    color: #ffffff;
+    font-family: "Arial";
+    font-size: 28px;
+    font-weight: 600;
+}
+
+QMessageBox QTextEdit, QMessageBox QLabel#qt_msgbox_label {
+    color: #ffffff;
+    font-family: "Arial";
+    font-size: 26px;
+    font-weight: 500;
+    padding: 10px;
+    background: transparent;
+}
+
+QMessageBox QPushButton {
+    min-width: 120px;
+    padding: 8px 16px;
+    font-family: "Arial";
+    font-size: 24px;
+    font-weight: 700;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    background-color: #383838;
+}
+
+QMessageBox QPushButton:hover {
+    background-color: #75b545;
+    color: #050505;
+}
+
+QMessageBox QPushButton:pressed {
+    background-color: #5ea23b;
+    color: #ffffff;
+}
+
+QMessageBox QPushButton:disabled {
+    background-color: #2e2e2e;
+    color: #7a7a7a;
+    border: 2px solid #3d3d3d;
+}
+
+/* VARIAÇÕES POR TIPO */
+QMessageBox[icon="Information"] {
+    border: 3px solid #75b545;
+}
+QMessageBox[icon="Information"] QLabel#qt_msgbox_label {
+    color: #75b545;
+}
+
+QMessageBox[icon="Warning"] {
+    border: 3px solid #ff8c1a;
+}
+QMessageBox[icon="Warning"] QLabel#qt_msgbox_label {
+    color: #ff8c1a;
+}
+
+QMessageBox[icon="Critical"] {
+    border: 3px solid #BF2A0D;
+}
+QMessageBox[icon="Critical"] QLabel#qt_msgbox_label {
+    color: #ff3612;
+}
+
+QMessageBox[icon="Question"] {
+    border: 3px solid #9F37A6;
+}
+QMessageBox[icon="Question"] QLabel#qt_msgbox_label {
+    color: #9F37A6;
+}
+
+
+/* ==========================================
+ * ESTILO DA TABELA (#tabela)
+ * ==========================================
+ */
+
+
+#tabela {
+    background-color: #2F3436;
+    color: #eeeeee;
+    border: 2px solid #5a5a5a;
+    border-radius: 6px;
+    gridline-color: #383838;
+    font-family: "Arial";
+    font-size: 24px;
+    font-weight: 600;
+    outline: 0;
+}
+
+#tabela::item {
+    padding: 10px 8px;
+    border: none;
+    border-bottom: 1px solid #383838;
+    background-color: transparent;
+}
+
+#tabela::item:focus {
+    background-color: #454545;
+    border: 2px solid #75b545;
+    color: #ffffff;
+    padding: 8px 6px;
+}
+
+#tabela::item:selected {
+    background-color: #75b545;
+    color: #050505;
+    font-weight: 700;
+}
+
+/* CABEÇALHO */
+QHeaderView {
+    background-color: #383838;
+    border: none;
+}
+
+QHeaderView::section {
+    background-color: #383838;
+    color: #ffffff;
+    padding: 10px 8px;
+    font-family: "Arial";
+    font-size: 26px;
+    font-weight: 700;
+    border-bottom: 2px solid #75b545;
+    border-right: 1px solid #5a5a5a;
+}
+
+QHeaderView::section:last {
+    border-right: none;
+}
+
+QHeaderView::down-arrow {
+    image: url(down_arrow_green.png);
+}
+
+QHeaderView::up-arrow {
+    image: url(up_arrow_green.png);
+}
+
+/* BARRAS DE ROLAGEM */
+QScrollBar:vertical {
+    background-color: #2F3436;
+    width: 16px;
+    border: none;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #5a5a5a;
+    min-height: 25px;
+    border-radius: 6px;
+    border: 1px solid #2F3436;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #75b545;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+    background: transparent;
+}
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+
+QScrollBar:horizontal {
+    background-color: #2F3436;
+    height: 16px;
+    border: none;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #5a5a5a;
+    min-width: 25px;
+    border-radius: 6px;
+    border: 1px solid #2F3436;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #75b545;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0px;
+    background: transparent;
+}
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: transparent;
+}
+
+/* CANTO INFERIOR DIREITO */
+QTableView QTableCornerButton::section {
+    background-color: #2F3436;
+    border: none;
+}
+
+
+/* ==========================================
+ * ESTILO QRadioButton
+ * ==========================================
+ */
+
+
+QRadioButton {
+    color: #ffffff;
+    font-family: "Arial";
+    font-size: 30px; 
+    font-weight: 700;
+    background: transparent;
+    padding: 5px;
+    spacing: 12px;
+}
+
+QRadioButton::indicator {
+    width: 22px;
+    height: 22px;
+    border-radius: 11px; 
+    border: 2px solid #bbbbbb;
+    background-color: transparent;
+    margin-right: 5px;
+}
+
+QRadioButton::indicator:unchecked:hover {
+    border-color: #75b545; 
+}
+
+QRadioButton::indicator:checked {
+    border: 2px solid #75b545;
+    
+    background-color: qradialgradient(
+        cx: 0.5, cy: 0.5,
+        fx: 0.5, fy: 0.5,
+        radius: 0.6, 
+        stop: 0.6 #75b545, 
+        stop: 0.61 transparent
+    );
+}
+
+QRadioButton::indicator:checked:hover {
+    border-color: #8cda54; 
+}
+
+QRadioButton:disabled {
+    color: #5a5a5a; 
+}
+
+QRadioButton::indicator:disabled {
+    border-color: #5a5a5a;
+    background-color: transparent;
+}
+
+QRadioButton::indicator:checked:disabled {
+    border: 2px solid #5a5a5a;
+    background-color: qradialgradient(
+        cx: 0.5, cy: 0.5,
+        fx: 0.5, fy: 0.5,
+        radius: 0.6,
+        stop: 0.6 #5a5a5a,
+        stop: 0.61 transparent
+    );
+}
+
+
+/* ==========================================
+ * ESTILO QLineEdit
+ * ==========================================
+ */
+
+
+QLineEdit {
+    background-color: #383838;
+    color: #ffffff;
+    border: 2px solid #5a5a5a;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-family: "Arial";
+    font-size: 26px;
+    font-weight: 600;
+    selection-background-color: #75b545;
+    selection-color: #050505;
+}
+
+QLineEdit:focus {
+    border: 2px solid #75b545;
+    background-color: #454545;
+}
+
+QLineEdit:disabled {
+    background-color: #2e2e2e;
+    color: #7a7a7a;
+    border: 2px solid #3d3d3d;
+}
+
+QLineEdit::placeholder {
+    color: #aaaaaa;
+    font-style: italic;
+    font-weight: 400;
+}
+
+/* ==========================================
+ * ESTILO QCOMBOBOX
+ * ==========================================
+ */
+
+
+QComboBox {
+    background-color: #383838;
+    color: #ffffff;
+    border: 2px solid #5a5a5a;
+    border-radius: 6px;
+    padding: 10px 50px 10px 15px;
+    font-family: "Arial";
+    font-size: 26px;
+    font-weight: 600;
+    selection-background-color: #75b545;
+    selection-color: #050505;
+}
+
+QComboBox:focus {
+    border: 2px solid #75b545;
+    background-color: #454545;
+}
+
+QComboBox:disabled {
+    background-color: #2e2e2e;
+    color: #7a7a7a;
+    border: 2px solid #3d3d3d;
+}
+
+
+/* ==========================================
+ * BOTÃO DA SETA (DROP-DOWN)
+ * ==========================================
+ */
+
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 50px;
+    background: transparent;
+    border: none;
+}
+
+QComboBox::down-arrow {
+    width: 0; 
+    height: 0;
+    border-style: solid;
+    border-width: 10px 10px 0 10px;
+    border-top-color: #aaaaaa;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+    border-left-color: transparent;
+    margin: auto; 
+}
+
+QComboBox:hover::down-arrow,
+QComboBox:focus::down-arrow,
+QComboBox:on::down-arrow {
+    border-top-color: #75b545;
+}
+
+QComboBox:disabled::down-arrow {
+    border-top-color: #7a7a7a;
+}
+
+
+/* ==========================================
+ * LISTA SUSPENSA (DROPDOWN LIST)
+ * ==========================================
+ */
+
+
+QComboBox QAbstractItemView {
+    background-color: #383838;
+    color: #ffffff;
+    border: 2px solid #75b545; 
+    border-radius: 6px;
+    
+    padding: 0px; 
+    
+    selection-background-color: #75b545;
+    selection-color: #050505;
+    font-family: "Arial";
+    font-size: 24px;
+    font-weight: 600;
+}
+
+QComboBox QAbstractItemView::item {
+    padding: 10px 15px;
+    min-height: 40px;
+    border-radius: 4px;
+    
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+QComboBox QAbstractItemView::item:first {
+    margin-top: 5px;
+}
+
+QComboBox QAbstractItemView::item:last {
+    margin-bottom: 5px;
+}
+
+
+QComboBox QAbstractItemView::item:hover {
+    background-color: #454545;
+    color: #ffffff;
+}
+
+
+/* ==========================================
+ * ESTILO QDATEEDIT
+ * ==========================================
+ */
+
+
+QDateEdit {
+    background-color: #383838;        
+    color: #ffffff;                  
+    border: 2px solid #5a5a5a;          
+    border-radius: 6px;                 
+    padding: 10px 20px 10px 15px;       
+    font-family: "Arial";
+    font-size: 26px;
+    font-weight: 600;
+    selection-background-color: #75b545; 
+    selection-color: #050505;        
+}
+
+QDateEdit:focus {
+    border: 2px solid #75b545;          
+    background-color: #454545;          
+}
+
+QDateEdit:disabled {
+    background-color: #2e2e2e;
+    color: #7a7a7a;
+    border: 2px solid #3d3d3d;
+}
+
+QDateEdit::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 50px;
+    background: transparent;
+    border: none;
+}
+
+QDateEdit::down-arrow {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 10px 10px 0 10px;
+    border-top-color: #aaaaaa;
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+    border-left-color: transparent;
+    margin: auto;
+}
+
+QDateEdit:hover::down-arrow, QDateEdit:focus::down-arrow, QDateEdit:on::down-arrow {
+    border-top-color: #75b545; 
+}
+
+QDateEdit:disabled::down-arrow {
+    border-top-color: #7a7a7a;
+}
+
+QCalendarWidget {
+    background-color: #2F3436;
+    border: 2px solid #75b545;
+    border-radius: 8px;
+    selection-background-color: #75b545;
+    selection-color: #050505;
+    font-family: "Arial";
+    font-size: 22px;
+    color: #ffffff;
+}
+
+QCalendarWidget QToolButton {
+    background-color: #383838;
+    color: #ffffff;
+    font-weight: 700;
+    border: none;
+    border-radius: 4px;
+    margin: 3px;
+    padding: 6px 12px;
+}
+
+QCalendarWidget QToolButton:hover {
+    background-color: #75b545;
+    color: #050505;
+}
+
+QCalendarWidget QToolButton::menu-indicator {
+    image: none;
+}
+
+QCalendarWidget QToolButton#qt_calendar_prevmonth, QCalendarWidget QToolButton#qt_calendar_nextmonth {
+    background: transparent;
+    border: none;
+    color: #aaaaaa;
+    font-size: 20px;
+}
+
+QCalendarWidget QToolButton#qt_calendar_prevmonth:hover, QCalendarWidget QToolButton#qt_calendar_nextmonth:hover {
+    color: #75b545;
+}
+
+QCalendarWidget QTableView {
+    background-color: #383838;
+    border-radius: 6px;
+    selection-background-color: #75b545;
+    selection-color: #050505;
+    gridline-color: #5a5a5a;
+    font-size: 20px;
+}
+
+QCalendarWidget QHeaderView {
+    background-color: #2F3436;
+    font-weight: 700;
+    color: #ffffff;
+}
