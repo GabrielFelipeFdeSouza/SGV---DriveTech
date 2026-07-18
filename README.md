@@ -4,13 +4,6 @@
 #### Professor Orientador: Profa. Dra. Tamara Angélica Baldo
 #### Universidade Tecnológica Federal do Paraná (UTFPR) - Campus Apucarana  
 
----
-
-## 👨‍🎓 **Alunos:**  
-- **Gabriel Felipe Ferdinandi de Souza;**   
-- **Thiago André Mattos Málaga;**  
-
----
 
 ## 📋 Informações:  
 **SGV DRIVE TECH** é um software que integra funcionalidade de gerenciamento de clientes, estoque e vendas de uma consessionária de veiculos. É um estudo de caso para o trabalho final da referida disciplina para usar os principios da POO.
